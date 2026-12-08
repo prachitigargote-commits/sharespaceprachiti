@@ -1,0 +1,6 @@
+{
+  "name": "SHARESPACE",
+  "description": "Access more. Own less. A hyperlocal resource-sharing and rental marketplace with structured offers, booking lifecycle tracking, community trust, and a Super Admin control center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
